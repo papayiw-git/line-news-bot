@@ -4,6 +4,10 @@
 
 **[ดาวน์โหลดไฟล์บอท](https://github.com/papayiw-git/line-news-bot/releases/latest/download/line-news-bot.mjs)** · [เปิดอ่านโค้ดบน GitHub](./line-news-bot.mjs)
 
+- [ตั้งรูปโปรไฟล์ รูปปก และรูปแบบการ์ดข่าว LINE](./docs/line-appearance.md)
+- [ตั้งให้เพจ Facebook ส่งลิงก์ทาง Messenger เมื่อมีคนคอมเมนต์](./docs/facebook-messenger.md)
+- [ตัวโพสต์และคอมเมนต์แรกพร้อมคัดลอก](./docs/facebook-copy.md)
+
 เตรียมบัญชี LINE และบัญชี Cloudflare ของตัวเอง ทำผ่านเบราว์เซอร์บนคอมได้ทั้งหมด เมื่อเสร็จแล้ว Cloudflare จะรันบอทให้แม้ปิดคอม
 
 ### 1. สร้างบัญชี LINE ให้บอท
